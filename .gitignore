@@ -1,0 +1,13 @@
+# Database files
+*.db
+*.sqlite
+*.mdb
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Claude files
+CLAUDE.md
+.claude/
